@@ -1,0 +1,8 @@
+MIME-Version: 1.0
+Content-Type: application/pkcs7-mime; name="smime.p7m"; smime-type=enveloped-data
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="smime.p7m"
+To: user@example.com
+Subject: PQC S/MIME Test Message
+
+MIIBEwYJKoZIhvcNAQcDoIIBBDCCAQACAQAxgb4wQgIBADAZMBQxEjAQBgNVBAMMCVRlc3QgQ2VydAIBATANBgkqhkiG9w0BAQEFAAQTZHVtbXlfZW5jcnlwdGVkX2tleaR4BgsqhkiG9w0BCRANAzBpAgEAMB0wGDEWMBQGA1UEAwwNVGVzdCBDZXJ0IEtFTQIBAjALBglghkgBZQMEBAEEDmtlbV9jaXBoZXJ0ZXh0MAsGCWCGSAFlAwQCAQIBIDALBglghkgBZQMEAS0EC3dyYXBwZWRfa2V5MDoGCSqGSIb3DQEHATAdBglghkgBZQMEASoEEDEyMzQ1Njc4OTAxMjM0NTaADmVuY3J5cHRlZF9kYXRh

@@ -1,0 +1,9 @@
+policy_name: pqc-only-smime-2026
+allowed_kinds:
+  - pqc
+allow_unknown: false
+approved_pqc_kems:
+  - "2.16.840.1.101.3.4.4.1"  # ML-KEM-512
+  - "2.16.840.1.101.3.4.4.2"  # ML-KEM-768
+  - "2.16.840.1.101.3.4.4.3"  # ML-KEM-1024
+approved_hybrid_kems: []

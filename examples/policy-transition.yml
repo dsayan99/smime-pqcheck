@@ -1,0 +1,13 @@
+policy_name: pqc-or-approved-hybrid-smime-2026
+allowed_kinds:
+  - pqc
+  - hybrid
+allow_unknown: false
+approved_pqc_kems:
+  - "2.16.840.1.101.3.4.4.1"
+  - "2.16.840.1.101.3.4.4.2"
+  - "2.16.840.1.101.3.4.4.3"
+approved_hybrid_kems:
+  # Add finalized composite/hybrid KEM OIDs here when your policy approves them.
+  # Unknown draft OIDs should not be accepted silently.
+  - "1.2.3.4.5.6.7.8.temporary-example"
